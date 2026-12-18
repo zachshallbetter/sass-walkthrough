@@ -2,15 +2,18 @@
 
 A small Sass walkthrough: SCSS partials for variables, layout and a button component, compiled to CSS for a static demo page.
 
-## Quick start
+## Open the demo locally
+
+The hosted demo is currently unavailable. Build the stylesheet and open the static page directly in your browser.
 
 ```sh
+git clone https://github.com/zachshallbetter/sass-walkthrough.git
+cd sass-walkthrough
 npm install
-npm run dev     # sass --watch src:public
-npm run build   # compressed CSS, no source map, into public/
+npm run build
 ```
 
-Then open `public/index.html`, which links the compiled `public/main.css`.
+Open [`public/index.html`](public/index.html) from your checkout. It loads the generated `public/main.css`. Run `npm run dev` while editing Sass to regenerate the stylesheet as you save.
 
 ## Repository map
 
